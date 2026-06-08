@@ -1,0 +1,28 @@
+22:02:35.951 INFO  ▶ Scenario start: "Non-admin user cannot delete a user via the REST API"
+22:02:35.982 INFO  step: there is an active non-admin user in the system
+22:02:36.018 DEBUG api-helpers.loginAsAdmin
+22:02:36.158 INFO  api-helpers.apiCreateUser | {"username":"e2e_nonadmin_mq1cpd8u"}
+22:02:36.211 DEBUG api-helpers.apiCreateUser succeeded | {"id":55}
+22:02:36.211 DEBUG non-admin user created | {"id":55,"username":"e2e_nonadmin_mq1cpd8u"}
+22:02:36.214 INFO  step: create also a test user (for authorization tests)
+22:02:36.246 DEBUG api-helpers.loginAsAdmin
+22:02:36.379 INFO  api-helpers.apiCreateUser | {"username":"e2e_authtest_mq1cpd8u"}
+22:02:36.443 DEBUG api-helpers.apiCreateUser succeeded | {"id":56}
+22:02:36.443 DEBUG also test user created | {"id":56,"username":"e2e_authtest_mq1cpd8u"}
+22:02:36.446 INFO  step: I am on the login page
+22:02:36.446 INFO  LoginPage.goto
+22:02:36.480 INFO  step: fill login form with stored credentials
+22:02:36.480 DEBUG LoginPage.fillUsername | {"value":"e2e_nonadmin_mq1cpd8u"}
+22:02:36.491 DEBUG LoginPage.fillPassword
+22:02:36.496 INFO  step: click Login button
+22:02:36.496 INFO  LoginPage.clickLoginButton
+22:02:36.536 INFO  step: assert dashboard visible
+22:02:36.536 DEBUG LoginPage.waitForDashboard
+22:02:36.610 DEBUG DashboardPage.waitForLoad
+22:02:36.635 INFO  step: DELETE /users/:id as non-admin | {"id":56}
+22:02:36.639 DEBUG DELETE /users response status | {"status":403}
+22:02:36.639 INFO  step: assert API response status | {"expectedStatus":403}
+22:02:36.640 INFO  cleanup: deleting test users | {"ids":[55,56]}
+22:02:36.709 DEBUG cleanup: deleted user | {"id":55}
+22:02:36.712 DEBUG cleanup: deleted user | {"id":56}
+22:02:36.713 INFO  ■ Scenario end

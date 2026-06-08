@@ -1,0 +1,15 @@
+22:07:15.675 INFO  ▶ Scenario start: "The statistics bar is visible and shows user counts"
+22:07:15.709 INFO  step: I am on the login page
+22:07:15.709 INFO  LoginPage.goto
+22:07:15.751 INFO  step: fill login form with admin credentials
+22:07:15.751 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:07:15.762 DEBUG LoginPage.fillPassword
+22:07:15.769 INFO  step: click Login button
+22:07:15.769 INFO  LoginPage.clickLoginButton
+22:07:15.807 INFO  step: assert dashboard visible
+22:07:15.807 DEBUG LoginPage.waitForDashboard
+22:07:15.872 DEBUG DashboardPage.waitForLoad
+22:07:15.920 INFO  step: assert stats bar visible
+22:07:15.924 INFO  step: assert total count at least | {"minCount":1}
+22:07:15.929 DEBUG total count | {"count":45}
+22:07:15.929 INFO  ■ Scenario end

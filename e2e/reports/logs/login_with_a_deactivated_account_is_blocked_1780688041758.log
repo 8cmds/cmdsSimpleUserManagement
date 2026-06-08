@@ -1,0 +1,6 @@
+21:34:01.758 INFO  ▶ Scenario start: "Login with a deactivated account is blocked"
+21:34:01.798 INFO  step: there is an inactive user in the system
+21:34:01.840 DEBUG api-helpers.loginAsAdmin
+21:34:31.808 ERROR FAILED: "Login with a deactivated account is blocked"
+21:34:31.842 INFO  ■ Scenario end
+21:34:31.949 ERROR api-helpers.loginAsAdmin failed | {"actualUrl":"http://localhost:3000/login"}

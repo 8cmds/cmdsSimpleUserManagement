@@ -1,0 +1,20 @@
+21:55:39.759 INFO  ▶ Scenario start: "Cancelling the Add User form does not create a user"
+21:55:39.794 INFO  step: I am on the login page
+21:55:39.794 INFO  LoginPage.goto
+21:55:39.831 INFO  step: fill login form with admin credentials
+21:55:39.831 DEBUG LoginPage.fillUsername | {"value":"admin"}
+21:55:39.842 DEBUG LoginPage.fillPassword
+21:55:39.849 INFO  step: click Login button
+21:55:39.849 INFO  LoginPage.clickLoginButton
+21:55:39.889 INFO  step: assert dashboard visible
+21:55:39.889 DEBUG LoginPage.waitForDashboard
+21:55:39.949 DEBUG DashboardPage.waitForLoad
+21:55:39.977 INFO  step: click Add User button
+21:55:39.977 INFO  DashboardPage.clickAddUser
+21:55:40.022 INFO  step: assert Add User form visible
+21:55:40.022 DEBUG UserModal.waitForOpen
+21:55:40.028 INFO  step: click Cancel in form
+21:55:40.028 INFO  UserModal.cancel
+21:55:40.271 INFO  step: assert user form closed
+21:55:40.271 DEBUG UserModal.waitForClosed
+21:55:40.275 INFO  ■ Scenario end

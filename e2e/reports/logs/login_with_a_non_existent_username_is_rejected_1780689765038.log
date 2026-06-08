@@ -1,0 +1,12 @@
+22:02:45.038 INFO  ▶ Scenario start: "Login with a non-existent username is rejected"
+22:02:45.077 INFO  step: I am on the login page
+22:02:45.077 INFO  LoginPage.goto
+22:02:45.117 INFO  step: enter username | {"value":"zzz_nobody_xyz"}
+22:02:45.117 DEBUG LoginPage.fillUsername | {"value":"zzz_nobody_xyz"}
+22:02:45.130 INFO  step: enter password
+22:02:45.130 DEBUG LoginPage.fillPassword
+22:02:45.138 INFO  step: click Login button
+22:02:45.138 INFO  LoginPage.clickLoginButton
+22:02:45.170 INFO  step: assert login error Invalid credentials
+22:02:45.205 INFO  step: assert still on login page
+22:02:45.207 INFO  ■ Scenario end

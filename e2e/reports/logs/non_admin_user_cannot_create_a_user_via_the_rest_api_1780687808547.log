@@ -1,0 +1,6 @@
+21:30:08.547 INFO  ▶ Scenario start: "Non-admin user cannot create a user via the REST API"
+21:30:08.585 INFO  step: there is an active non-admin user in the system
+21:30:08.621 DEBUG api-helpers.loginAsAdmin
+21:30:38.587 ERROR FAILED: "Non-admin user cannot create a user via the REST API"
+21:30:38.618 INFO  ■ Scenario end
+21:30:38.704 ERROR api-helpers.loginAsAdmin failed | {"actualUrl":"http://localhost:3000/login"}

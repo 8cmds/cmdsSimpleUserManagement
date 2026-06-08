@@ -1,0 +1,16 @@
+22:03:30.298 INFO  ▶ Scenario start: "Searching for a non-existent term shows the empty state message"
+22:03:30.334 INFO  step: I am on the login page
+22:03:30.334 INFO  LoginPage.goto
+22:03:30.377 INFO  step: fill login form with admin credentials
+22:03:30.377 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:03:30.388 DEBUG LoginPage.fillPassword
+22:03:30.394 INFO  step: click Login button
+22:03:30.394 INFO  LoginPage.clickLoginButton
+22:03:30.434 INFO  step: assert dashboard visible
+22:03:30.434 DEBUG LoginPage.waitForDashboard
+22:03:30.497 DEBUG DashboardPage.waitForLoad
+22:03:30.536 INFO  step: search | {"query":"zzznosuchwwwuserxxx"}
+22:03:30.536 INFO  DashboardPage.search | {"query":"zzznosuchwwwuserxxx"}
+22:03:30.850 INFO  step: assert text on page | {"text":"No users found"}
+22:03:30.854 INFO  step: assert stats bar not visible
+22:03:30.858 INFO  ■ Scenario end

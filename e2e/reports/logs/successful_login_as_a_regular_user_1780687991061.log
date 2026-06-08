@@ -1,0 +1,6 @@
+21:33:11.062 INFO  ▶ Scenario start: "Successful login as a regular user"
+21:33:11.101 INFO  step: there is an active user in the system
+21:33:11.139 DEBUG api-helpers.loginAsAdmin
+21:33:41.110 ERROR FAILED: "Successful login as a regular user"
+21:33:41.149 INFO  ■ Scenario end
+21:33:41.223 ERROR api-helpers.loginAsAdmin failed | {"actualUrl":"http://localhost:3000/login"}

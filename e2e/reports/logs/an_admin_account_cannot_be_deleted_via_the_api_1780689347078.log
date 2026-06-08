@@ -1,0 +1,15 @@
+21:55:47.078 INFO  ▶ Scenario start: "An admin account cannot be deleted via the API"
+21:55:47.121 INFO  step: I am on the login page
+21:55:47.121 INFO  LoginPage.goto
+21:55:47.170 INFO  step: fill login form with admin credentials
+21:55:47.170 DEBUG LoginPage.fillUsername | {"value":"admin"}
+21:55:47.182 DEBUG LoginPage.fillPassword
+21:55:47.188 INFO  step: click Login button
+21:55:47.189 INFO  LoginPage.clickLoginButton
+21:55:47.219 INFO  step: assert dashboard visible
+21:55:47.219 DEBUG LoginPage.waitForDashboard
+21:55:47.287 DEBUG DashboardPage.waitForLoad
+21:55:47.323 INFO  step: DELETE own account via API
+21:55:47.330 DEBUG DELETE own account status | {"status":403}
+21:55:47.330 INFO  step: assert API response status | {"expectedStatus":403}
+21:55:47.331 INFO  ■ Scenario end

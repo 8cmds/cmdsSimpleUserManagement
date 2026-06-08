@@ -1,0 +1,30 @@
+21:55:39.035 INFO  ▶ Scenario start: "Successfully add an administrator user"
+21:55:39.072 INFO  step: I am on the login page
+21:55:39.072 INFO  LoginPage.goto
+21:55:39.115 INFO  step: fill login form with admin credentials
+21:55:39.115 DEBUG LoginPage.fillUsername | {"value":"admin"}
+21:55:39.127 DEBUG LoginPage.fillPassword
+21:55:39.134 INFO  step: click Login button
+21:55:39.134 INFO  LoginPage.clickLoginButton
+21:55:39.171 INFO  step: assert dashboard visible
+21:55:39.172 DEBUG LoginPage.waitForDashboard
+21:55:39.234 DEBUG DashboardPage.waitForLoad
+21:55:39.265 INFO  step: click Add User button
+21:55:39.265 INFO  DashboardPage.clickAddUser
+21:55:39.308 INFO  step: assert Add User form visible
+21:55:39.308 DEBUG UserModal.waitForOpen
+21:55:39.315 INFO  step: fill required user fields
+21:55:39.315 DEBUG UserModal.fillUsername | {"value":"e2e_newuser_mq1cgfk0"}
+21:55:39.321 DEBUG UserModal.fillPassword
+21:55:39.328 DEBUG required fields filled | {"username":"e2e_newuser_mq1cgfk0"}
+21:55:39.328 INFO  step: check Is Active checkbox
+21:55:39.328 DEBUG UserModal.checkIsActive
+21:55:39.332 INFO  step: check Is Admin checkbox
+21:55:39.332 DEBUG UserModal.checkIsAdmin
+21:55:39.575 INFO  step: click Submit button
+21:55:39.575 INFO  UserModal.submit
+21:55:39.630 INFO  step: assert user form closed
+21:55:39.631 DEBUG UserModal.waitForClosed
+21:55:39.739 INFO  step: assert success toast | {"text":"User added"}
+21:55:39.744 INFO  step: assert test user role | {"username":"e2e_newuser_mq1cgfk0","role":"Admin"}
+21:55:39.749 INFO  ■ Scenario end

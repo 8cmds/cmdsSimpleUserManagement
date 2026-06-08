@@ -1,0 +1,13 @@
+22:02:43.732 INFO  ▶ Scenario start: "Successful login as administrator"
+22:02:43.765 INFO  step: I am on the login page
+22:02:43.765 INFO  LoginPage.goto
+22:02:43.802 INFO  step: fill login form with admin credentials
+22:02:43.802 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:02:43.814 DEBUG LoginPage.fillPassword
+22:02:43.820 INFO  step: click Login button
+22:02:43.820 INFO  LoginPage.clickLoginButton
+22:02:43.852 INFO  step: assert dashboard visible
+22:02:43.852 DEBUG LoginPage.waitForDashboard
+22:02:43.912 DEBUG DashboardPage.waitForLoad
+22:02:43.948 INFO  step: assert header username | {"username":"admin"}
+22:02:43.952 INFO  ■ Scenario end

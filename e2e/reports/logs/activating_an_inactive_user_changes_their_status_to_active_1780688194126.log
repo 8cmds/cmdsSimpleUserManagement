@@ -1,0 +1,14 @@
+21:36:34.127 INFO  ▶ Scenario start: "Activating an inactive user changes their status to Active"
+21:36:34.165 INFO  step: I am on the login page
+21:36:34.165 INFO  LoginPage.goto
+21:36:34.201 INFO  step: fill login form with admin credentials
+21:36:34.201 DEBUG LoginPage.fillUsername | {"value":"admin"}
+21:36:34.212 DEBUG LoginPage.fillPassword
+21:36:34.218 INFO  step: click Login button
+21:36:34.218 INFO  LoginPage.clickLoginButton
+21:36:34.249 INFO  step: assert dashboard visible
+21:36:34.249 DEBUG LoginPage.waitForDashboard
+21:36:44.253 ERROR LoginPage.waitForDashboard timed out | {"actualUrl":"http://localhost:3000/login"}
+21:36:44.253 ERROR Dashboard not visible | {"error":"Expected navigation to \"/dashboard\" but ended up at \"http://localhost:3000/login\". Check server status or credentials."}
+21:36:44.254 ERROR FAILED: "Activating an inactive user changes their status to Active"
+21:36:44.295 INFO  ■ Scenario end

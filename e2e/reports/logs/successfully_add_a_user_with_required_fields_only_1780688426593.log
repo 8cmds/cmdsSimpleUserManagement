@@ -1,0 +1,26 @@
+21:40:26.600 INFO  ▶ Scenario start: "Successfully add a user with required fields only"
+21:40:26.651 INFO  step: I am on the login page
+21:40:26.652 INFO  LoginPage.goto
+21:40:26.697 INFO  step: fill login form with admin credentials
+21:40:26.697 DEBUG LoginPage.fillUsername | {"value":"admin"}
+21:40:26.708 DEBUG LoginPage.fillPassword
+21:40:26.714 INFO  step: click Login button
+21:40:26.715 INFO  LoginPage.clickLoginButton
+21:40:26.760 INFO  step: assert dashboard visible
+21:40:26.760 DEBUG LoginPage.waitForDashboard
+21:40:26.842 DEBUG DashboardPage.waitForLoad
+21:40:26.868 INFO  step: click Add User button
+21:40:26.868 INFO  DashboardPage.clickAddUser
+21:40:26.906 INFO  step: assert Add User form visible
+21:40:26.906 DEBUG UserModal.waitForOpen
+21:40:26.913 INFO  step: fill required user fields
+21:40:26.913 DEBUG UserModal.fillUsername | {"value":"e2e_newuser_mq1bwviw"}
+21:40:26.919 DEBUG UserModal.fillPassword
+21:40:26.924 DEBUG required fields filled | {"username":"e2e_newuser_mq1bwviw"}
+21:40:26.924 INFO  step: click Submit button
+21:40:26.925 INFO  UserModal.submit
+21:40:27.163 INFO  step: assert user form closed
+21:40:27.163 DEBUG UserModal.waitForClosed
+21:40:27.256 INFO  step: assert success toast | {"text":"User added"}
+21:40:27.260 INFO  step: assert test user appears | {"username":"e2e_newuser_mq1bwviw"}
+21:40:27.263 INFO  ■ Scenario end

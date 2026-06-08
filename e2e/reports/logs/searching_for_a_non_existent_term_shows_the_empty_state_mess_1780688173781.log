@@ -1,0 +1,14 @@
+21:36:13.781 INFO  ▶ Scenario start: "Searching for a non-existent term shows the empty state message"
+21:36:13.817 INFO  step: I am on the login page
+21:36:13.817 INFO  LoginPage.goto
+21:36:13.858 INFO  step: fill login form with admin credentials
+21:36:13.859 DEBUG LoginPage.fillUsername | {"value":"admin"}
+21:36:13.870 DEBUG LoginPage.fillPassword
+21:36:13.876 INFO  step: click Login button
+21:36:13.876 INFO  LoginPage.clickLoginButton
+21:36:13.919 INFO  step: assert dashboard visible
+21:36:13.919 DEBUG LoginPage.waitForDashboard
+21:36:23.937 ERROR LoginPage.waitForDashboard timed out | {"actualUrl":"http://localhost:3000/login"}
+21:36:23.937 ERROR Dashboard not visible | {"error":"Expected navigation to \"/dashboard\" but ended up at \"http://localhost:3000/login\". Check server status or credentials."}
+21:36:23.939 ERROR FAILED: "Searching for a non-existent term shows the empty state message"
+21:36:23.973 INFO  ■ Scenario end

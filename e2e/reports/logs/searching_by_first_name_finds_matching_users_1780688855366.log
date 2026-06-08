@@ -1,0 +1,14 @@
+21:47:35.367 INFO  ▶ Scenario start: "Searching by first name finds matching users"
+21:47:35.407 INFO  step: I am on the login page
+21:47:35.407 INFO  LoginPage.goto
+21:47:35.450 INFO  step: fill login form with admin credentials
+21:47:35.450 DEBUG LoginPage.fillUsername | {"value":"admin"}
+21:47:35.460 DEBUG LoginPage.fillPassword
+21:47:35.464 INFO  step: click Login button
+21:47:35.464 INFO  LoginPage.clickLoginButton
+21:47:35.506 INFO  step: assert dashboard visible
+21:47:35.506 DEBUG LoginPage.waitForDashboard
+21:47:45.518 ERROR LoginPage.waitForDashboard timed out | {"actualUrl":"http://localhost:3000/login"}
+21:47:45.518 ERROR Dashboard not visible | {"error":"Expected navigation to \"/dashboard\" but ended up at \"http://localhost:3000/login\". Check server status or credentials."}
+21:47:45.519 ERROR FAILED: "Searching by first name finds matching users"
+21:47:45.547 INFO  ■ Scenario end

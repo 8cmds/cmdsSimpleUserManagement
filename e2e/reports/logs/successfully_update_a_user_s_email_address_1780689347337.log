@@ -1,0 +1,29 @@
+21:55:47.338 INFO  ▶ Scenario start: "Successfully update a user's email address"
+21:55:47.373 INFO  step: I am on the login page
+21:55:47.373 INFO  LoginPage.goto
+21:55:47.414 INFO  step: fill login form with admin credentials
+21:55:47.415 DEBUG LoginPage.fillUsername | {"value":"admin"}
+21:55:47.426 DEBUG LoginPage.fillPassword
+21:55:47.431 INFO  step: click Login button
+21:55:47.431 INFO  LoginPage.clickLoginButton
+21:55:47.471 INFO  step: assert dashboard visible
+21:55:47.472 DEBUG LoginPage.waitForDashboard
+21:55:47.542 DEBUG DashboardPage.waitForLoad
+21:55:47.578 INFO  step: create test user via API
+21:55:47.650 DEBUG DashboardPage.waitForLoad
+21:55:47.673 DEBUG test user created | {"id":30,"username":"e2e_testuser_mq1cglyl"}
+21:55:47.674 INFO  step: click Edit for test user | {"username":"e2e_testuser_mq1cglyl"}
+21:55:47.674 INFO  DashboardPage.clickEditFor | {"username":"e2e_testuser_mq1cglyl"}
+21:55:47.720 INFO  step: assert Edit User form visible
+21:55:47.720 DEBUG UserModal.waitForOpen
+21:55:47.728 INFO  step: fill email field | {"email":"updated@example.com"}
+21:55:47.728 DEBUG UserModal.fillEmail | {"value":"updated@example.com"}
+21:55:47.735 INFO  step: click Submit button
+21:55:47.735 INFO  UserModal.submit
+21:55:47.990 INFO  step: assert user form closed
+21:55:47.990 DEBUG UserModal.waitForClosed
+21:55:48.032 INFO  step: assert success toast | {"text":"User updated"}
+21:55:48.035 INFO  step: assert email in row | {"email":"updated@example.com"}
+21:55:48.039 INFO  cleanup: deleting test users | {"ids":[30]}
+21:55:48.112 DEBUG cleanup: deleted user | {"id":30}
+21:55:48.119 INFO  ■ Scenario end

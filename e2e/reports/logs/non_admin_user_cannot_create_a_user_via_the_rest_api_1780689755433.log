@@ -1,0 +1,22 @@
+22:02:35.433 INFO  ▶ Scenario start: "Non-admin user cannot create a user via the REST API"
+22:02:35.466 INFO  step: there is an active non-admin user in the system
+22:02:35.500 DEBUG api-helpers.loginAsAdmin
+22:02:35.634 INFO  api-helpers.apiCreateUser | {"username":"e2e_nonadmin_mq1cpcuh"}
+22:02:35.699 DEBUG api-helpers.apiCreateUser succeeded | {"id":54}
+22:02:35.699 DEBUG non-admin user created | {"id":54,"username":"e2e_nonadmin_mq1cpcuh"}
+22:02:35.702 INFO  step: I am on the login page
+22:02:35.703 INFO  LoginPage.goto
+22:02:35.737 INFO  step: fill login form with stored credentials
+22:02:35.737 DEBUG LoginPage.fillUsername | {"value":"e2e_nonadmin_mq1cpcuh"}
+22:02:35.748 DEBUG LoginPage.fillPassword
+22:02:35.752 INFO  step: click Login button
+22:02:35.752 INFO  LoginPage.clickLoginButton
+22:02:35.787 INFO  step: assert dashboard visible
+22:02:35.787 DEBUG LoginPage.waitForDashboard
+22:02:35.845 DEBUG DashboardPage.waitForLoad
+22:02:35.875 INFO  step: POST /users as non-admin
+22:02:35.879 DEBUG POST /users response status | {"status":403}
+22:02:35.880 INFO  step: assert API response status | {"expectedStatus":403}
+22:02:35.880 INFO  cleanup: deleting test users | {"ids":[54]}
+22:02:35.942 DEBUG cleanup: deleted user | {"id":54}
+22:02:35.944 INFO  ■ Scenario end

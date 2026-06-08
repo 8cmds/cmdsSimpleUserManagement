@@ -1,0 +1,30 @@
+22:07:07.520 INFO  ▶ Scenario start: "Successfully update a user's first and last name"
+22:07:07.555 INFO  step: I am on the login page
+22:07:07.555 INFO  LoginPage.goto
+22:07:07.591 INFO  step: fill login form with admin credentials
+22:07:07.591 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:07:07.602 DEBUG LoginPage.fillPassword
+22:07:07.606 INFO  step: click Login button
+22:07:07.606 INFO  LoginPage.clickLoginButton
+22:07:07.641 INFO  step: assert dashboard visible
+22:07:07.641 DEBUG LoginPage.waitForDashboard
+22:07:07.708 DEBUG DashboardPage.waitForLoad
+22:07:07.763 INFO  step: create test user via API
+22:07:07.835 DEBUG DashboardPage.waitForLoad
+22:07:07.867 DEBUG test user created | {"id":119,"username":"e2e_testuser_mq1cv6sj"}
+22:07:07.867 INFO  step: click Edit for test user | {"username":"e2e_testuser_mq1cv6sj"}
+22:07:07.867 INFO  DashboardPage.clickEditFor | {"username":"e2e_testuser_mq1cv6sj"}
+22:07:07.908 INFO  step: assert Edit User form visible
+22:07:07.908 DEBUG UserModal.waitForOpen
+22:07:07.914 INFO  step: fill first name | {"value":"Alice"}
+22:07:07.914 DEBUG UserModal.fillFirstName | {"value":"Alice"}
+22:07:07.921 INFO  step: fill last name | {"value":"Smith"}
+22:07:07.921 DEBUG UserModal.fillLastName | {"value":"Smith"}
+22:07:07.925 INFO  step: click Submit button
+22:07:07.925 INFO  UserModal.submit
+22:07:08.157 INFO  step: assert user form closed
+22:07:08.157 DEBUG UserModal.waitForClosed
+22:07:08.196 INFO  step: assert success toast | {"text":"User updated"}
+22:07:08.199 INFO  cleanup: deleting test users | {"ids":[119]}
+22:07:08.294 DEBUG cleanup: deleted user | {"id":119}
+22:07:08.295 INFO  ■ Scenario end

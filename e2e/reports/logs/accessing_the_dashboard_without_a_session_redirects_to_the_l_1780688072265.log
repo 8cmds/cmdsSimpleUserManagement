@@ -1,0 +1,4 @@
+21:34:32.266 INFO  ▶ Scenario start: "Accessing the dashboard without a session redirects to the login page"
+21:34:32.303 INFO  step: navigate to | {"path":"/dashboard"}
+21:34:32.337 INFO  step: assert on login page
+21:34:32.356 INFO  ■ Scenario end

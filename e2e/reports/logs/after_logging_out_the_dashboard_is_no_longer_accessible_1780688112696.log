@@ -1,0 +1,12 @@
+21:35:12.696 INFO  ▶ Scenario start: "After logging out the dashboard is no longer accessible"
+21:35:12.733 INFO  step: I am logged in as admin
+21:35:12.733 INFO  LoginPage.goto
+21:35:12.773 INFO  LoginPage.login | {"username":"admin"}
+21:35:12.773 DEBUG LoginPage.fillUsername | {"value":"admin"}
+21:35:12.786 DEBUG LoginPage.fillPassword
+21:35:12.791 INFO  LoginPage.clickLoginButton
+21:35:12.836 DEBUG LoginPage.waitForDashboard
+21:35:22.851 ERROR LoginPage.waitForDashboard timed out | {"actualUrl":"http://localhost:3000/login"}
+21:35:22.852 ERROR Failed to log in as admin | {"error":"Expected navigation to \"/dashboard\" but ended up at \"http://localhost:3000/login\". Check server status or credentials."}
+21:35:22.854 ERROR FAILED: "After logging out the dashboard is no longer accessible"
+21:35:22.892 INFO  ■ Scenario end

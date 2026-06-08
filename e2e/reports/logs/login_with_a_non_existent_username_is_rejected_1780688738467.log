@@ -1,0 +1,13 @@
+21:45:38.467 INFO  ▶ Scenario start: "Login with a non-existent username is rejected"
+21:45:38.508 INFO  step: I am on the login page
+21:45:38.508 INFO  LoginPage.goto
+21:45:38.567 INFO  step: enter username | {"value":"zzz_nobody_xyz"}
+21:45:38.567 DEBUG LoginPage.fillUsername | {"value":"zzz_nobody_xyz"}
+21:45:38.582 INFO  step: enter password
+21:45:38.582 DEBUG LoginPage.fillPassword
+21:45:38.589 INFO  step: click Login button
+21:45:38.589 INFO  LoginPage.clickLoginButton
+21:45:38.630 INFO  step: assert login error Invalid credentials
+21:45:43.670 ERROR Login error not visible or wrong text | {"error":"expect(locator).toContainText(expected) failed\n\nLocator: locator('#login-error')\nExpected substring: \"Invalid credentials\"\nReceived string:    \"Too many login attempts. Try again in 10 min.\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"to.have.text\" with timeout 5000ms\n  - waiting for locator('#login-error')\n    14 × locator resolved to <div id=\"login-error\" class=\"alert alert-error\">Too many login attempts. Try again in 10 min.</div>\n       - unexpected value \"Too many login attempts. Try again in 10 min.\"\n"}
+21:45:43.671 ERROR FAILED: "Login with a non-existent username is rejected"
+21:45:43.709 INFO  ■ Scenario end

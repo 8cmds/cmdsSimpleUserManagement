@@ -1,0 +1,21 @@
+22:03:12.596 INFO  ▶ Scenario start: "Non-admin user does not see the Add User button"
+22:03:12.633 INFO  step: there is an active non-admin user in the system
+22:03:12.677 DEBUG api-helpers.loginAsAdmin
+22:03:12.809 INFO  api-helpers.apiCreateUser | {"username":"e2e_nonadmin_mq1cq5iv"}
+22:03:12.874 DEBUG api-helpers.apiCreateUser succeeded | {"id":81}
+22:03:12.874 DEBUG non-admin user created | {"id":81,"username":"e2e_nonadmin_mq1cq5iv"}
+22:03:12.877 INFO  step: I am on the login page
+22:03:12.877 INFO  LoginPage.goto
+22:03:12.912 INFO  step: fill login form with stored credentials
+22:03:12.912 DEBUG LoginPage.fillUsername | {"value":"e2e_nonadmin_mq1cq5iv"}
+22:03:12.923 DEBUG LoginPage.fillPassword
+22:03:12.927 INFO  step: click Login button
+22:03:12.927 INFO  LoginPage.clickLoginButton
+22:03:12.968 INFO  step: assert dashboard visible
+22:03:12.968 DEBUG LoginPage.waitForDashboard
+22:03:13.028 DEBUG DashboardPage.waitForLoad
+22:03:13.062 INFO  step: assert Add User button not visible
+22:03:13.062 DEBUG DashboardPage.waitForLoad
+22:03:13.087 INFO  cleanup: deleting test users | {"ids":[81]}
+22:03:13.161 DEBUG cleanup: deleted user | {"id":81}
+22:03:13.167 INFO  ■ Scenario end

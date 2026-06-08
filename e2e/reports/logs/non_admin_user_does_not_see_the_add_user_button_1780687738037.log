@@ -1,0 +1,21 @@
+21:28:58.038 INFO  ▶ Scenario start: "Non-admin user does not see the Add User button"
+21:28:58.072 INFO  step: there is an active non-admin user in the system
+21:28:58.108 DEBUG api-helpers.loginAsAdmin
+21:28:58.242 INFO  api-helpers.apiCreateUser | {"username":"e2e_nonadmin_mq1bi47r"}
+21:28:58.306 DEBUG api-helpers.apiCreateUser succeeded | {"id":14}
+21:28:58.306 DEBUG non-admin user created | {"id":14,"username":"e2e_nonadmin_mq1bi47r"}
+21:28:58.310 INFO  step: I am on the login page
+21:28:58.310 INFO  LoginPage.goto
+21:28:58.352 INFO  step: fill login form with stored credentials
+21:28:58.352 DEBUG LoginPage.fillUsername | {"value":"e2e_nonadmin_mq1bi47r"}
+21:28:58.363 DEBUG LoginPage.fillPassword
+21:28:58.368 INFO  step: click Login button
+21:28:58.368 INFO  LoginPage.clickLoginButton
+21:28:58.400 INFO  step: assert dashboard visible
+21:28:58.400 DEBUG LoginPage.waitForDashboard
+21:29:08.414 ERROR LoginPage.waitForDashboard timed out | {"actualUrl":"http://localhost:3000/login"}
+21:29:08.415 ERROR Dashboard not visible | {"error":"Expected navigation to \"/dashboard\" but ended up at \"http://localhost:3000/login\". Check server status or credentials."}
+21:29:08.415 INFO  cleanup: deleting test users | {"ids":[14]}
+21:29:38.562 WARN  cleanup failed – orphaned e2e_ users may remain | {"error":"Expected navigation to \"/dashboard\" but ended up at \"http://localhost:3000/login\". Check server status or credentials."}
+21:29:38.564 ERROR FAILED: "Non-admin user does not see the Add User button"
+21:29:38.589 INFO  ■ Scenario end

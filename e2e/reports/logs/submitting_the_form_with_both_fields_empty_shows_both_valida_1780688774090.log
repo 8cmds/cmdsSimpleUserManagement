@@ -1,0 +1,8 @@
+21:46:14.091 INFO  ▶ Scenario start: "Submitting the form with both fields empty shows both validation errors"
+21:46:14.128 INFO  step: I am on the login page
+21:46:14.129 INFO  LoginPage.goto
+21:46:14.170 INFO  step: click Login button
+21:46:14.170 INFO  LoginPage.clickLoginButton
+21:46:14.214 INFO  step: assert username validation error visible
+21:46:14.217 INFO  step: assert password validation error visible
+21:46:14.221 INFO  ■ Scenario end

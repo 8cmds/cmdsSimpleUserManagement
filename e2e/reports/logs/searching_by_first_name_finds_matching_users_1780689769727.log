@@ -1,0 +1,20 @@
+22:02:49.728 INFO  ▶ Scenario start: "Searching by first name finds matching users"
+22:02:49.764 INFO  step: I am on the login page
+22:02:49.764 INFO  LoginPage.goto
+22:02:49.798 INFO  step: fill login form with admin credentials
+22:02:49.798 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:02:49.808 DEBUG LoginPage.fillPassword
+22:02:49.812 INFO  step: click Login button
+22:02:49.812 INFO  LoginPage.clickLoginButton
+22:02:49.852 INFO  step: assert dashboard visible
+22:02:49.852 DEBUG LoginPage.waitForDashboard
+22:02:49.913 DEBUG DashboardPage.waitForLoad
+22:02:49.949 INFO  step: create test user with first name | {"firstName":"Zephyrus"}
+22:02:50.017 DEBUG DashboardPage.waitForLoad
+22:02:50.040 DEBUG test user with first name created | {"id":72,"username":"e2e_fntest_mq1cpnvo"}
+22:02:50.041 INFO  step: search | {"query":"Zephyrus"}
+22:02:50.041 INFO  DashboardPage.search | {"query":"Zephyrus"}
+22:02:50.361 INFO  step: assert test user appears | {"username":"e2e_fntest_mq1cpnvo"}
+22:02:50.365 INFO  cleanup: deleting test users | {"ids":[72]}
+22:02:50.430 DEBUG cleanup: deleted user | {"id":72}
+22:02:50.437 INFO  ■ Scenario end

@@ -1,0 +1,20 @@
+22:02:48.981 INFO  ▶ Scenario start: "Searching by partial email finds matching users"
+22:02:49.015 INFO  step: I am on the login page
+22:02:49.015 INFO  LoginPage.goto
+22:02:49.048 INFO  step: fill login form with admin credentials
+22:02:49.048 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:02:49.060 DEBUG LoginPage.fillPassword
+22:02:49.064 INFO  step: click Login button
+22:02:49.064 INFO  LoginPage.clickLoginButton
+22:02:49.105 INFO  step: assert dashboard visible
+22:02:49.105 DEBUG LoginPage.waitForDashboard
+22:02:49.193 DEBUG DashboardPage.waitForLoad
+22:02:49.225 INFO  step: create test user with email | {"email":"findme@search.com"}
+22:02:49.287 DEBUG DashboardPage.waitForLoad
+22:02:49.311 DEBUG test user with email created | {"id":71,"username":"e2e_emailtest_mq1cpnav","email":"findme@search.com"}
+22:02:49.312 INFO  step: search | {"query":"findme@search.com"}
+22:02:49.312 INFO  DashboardPage.search | {"query":"findme@search.com"}
+22:02:49.631 INFO  step: assert test user appears | {"username":"e2e_emailtest_mq1cpnav"}
+22:02:49.635 INFO  cleanup: deleting test users | {"ids":[71]}
+22:02:49.712 DEBUG cleanup: deleted user | {"id":71}
+22:02:49.719 INFO  ■ Scenario end

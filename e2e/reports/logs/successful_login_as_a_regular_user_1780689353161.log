@@ -1,0 +1,19 @@
+21:55:53.162 INFO  ▶ Scenario start: "Successful login as a regular user"
+21:55:53.206 INFO  step: there is an active user in the system
+21:55:53.249 DEBUG api-helpers.loginAsAdmin
+21:55:53.402 INFO  api-helpers.apiCreateUser | {"username":"e2e_activeuser_mq1cgqgl"}
+21:55:53.470 DEBUG api-helpers.apiCreateUser succeeded | {"id":38}
+21:55:53.471 DEBUG active user created | {"id":38,"username":"e2e_activeuser_mq1cgqgl"}
+21:55:53.473 INFO  step: I am on the login page
+21:55:53.473 INFO  LoginPage.goto
+21:55:53.508 INFO  step: fill login form with stored credentials
+21:55:53.508 DEBUG LoginPage.fillUsername | {"value":"e2e_activeuser_mq1cgqgl"}
+21:55:53.522 DEBUG LoginPage.fillPassword
+21:55:53.527 INFO  step: click Login button
+21:55:53.527 INFO  LoginPage.clickLoginButton
+21:55:53.572 INFO  step: assert dashboard visible
+21:55:53.572 DEBUG LoginPage.waitForDashboard
+21:55:53.642 DEBUG DashboardPage.waitForLoad
+21:55:53.674 INFO  cleanup: deleting test users | {"ids":[38]}
+21:55:53.767 DEBUG cleanup: deleted user | {"id":38}
+21:55:53.769 INFO  ■ Scenario end

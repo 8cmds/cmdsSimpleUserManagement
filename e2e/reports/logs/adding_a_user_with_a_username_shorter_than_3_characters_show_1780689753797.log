@@ -1,0 +1,24 @@
+22:02:33.797 INFO  ▶ Scenario start: "Adding a user with a username shorter than 3 characters shows an error"
+22:02:33.830 INFO  step: I am on the login page
+22:02:33.831 INFO  LoginPage.goto
+22:02:33.863 INFO  step: fill login form with admin credentials
+22:02:33.863 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:02:33.874 DEBUG LoginPage.fillPassword
+22:02:33.878 INFO  step: click Login button
+22:02:33.878 INFO  LoginPage.clickLoginButton
+22:02:33.921 INFO  step: assert dashboard visible
+22:02:33.921 DEBUG LoginPage.waitForDashboard
+22:02:33.979 DEBUG DashboardPage.waitForLoad
+22:02:34.011 INFO  step: click Add User button
+22:02:34.011 INFO  DashboardPage.clickAddUser
+22:02:34.052 INFO  step: assert Add User form visible
+22:02:34.052 DEBUG UserModal.waitForOpen
+22:02:34.057 INFO  step: fill username field in form | {"value":"ab"}
+22:02:34.058 DEBUG UserModal.fillUsername | {"value":"ab"}
+22:02:34.061 INFO  step: fill password in form
+22:02:34.061 DEBUG UserModal.fillPassword
+22:02:34.068 INFO  step: click Submit button
+22:02:34.068 INFO  UserModal.submit
+22:02:34.320 INFO  step: assert username field error 3–30 characters
+22:02:34.325 INFO  step: assert user form remains open
+22:02:34.334 INFO  ■ Scenario end

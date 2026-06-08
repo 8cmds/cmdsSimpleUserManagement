@@ -1,0 +1,28 @@
+22:06:57.270 INFO  ▶ Scenario start: "Successfully add an active user"
+22:06:57.303 INFO  step: I am on the login page
+22:06:57.303 INFO  LoginPage.goto
+22:06:57.337 INFO  step: fill login form with admin credentials
+22:06:57.337 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:06:57.348 DEBUG LoginPage.fillPassword
+22:06:57.353 INFO  step: click Login button
+22:06:57.353 INFO  LoginPage.clickLoginButton
+22:06:57.391 INFO  step: assert dashboard visible
+22:06:57.391 DEBUG LoginPage.waitForDashboard
+22:06:57.449 DEBUG DashboardPage.waitForLoad
+22:06:57.490 INFO  step: click Add User button
+22:06:57.490 INFO  DashboardPage.clickAddUser
+22:06:57.527 INFO  step: assert Add User form visible
+22:06:57.527 DEBUG UserModal.waitForOpen
+22:06:57.534 INFO  step: fill required user fields
+22:06:57.534 DEBUG UserModal.fillUsername | {"value":"e2e_newuser_mq1cuyvr"}
+22:06:57.540 DEBUG UserModal.fillPassword
+22:06:57.545 DEBUG required fields filled | {"username":"e2e_newuser_mq1cuyvr"}
+22:06:57.545 INFO  step: check Is Active checkbox
+22:06:57.545 DEBUG UserModal.checkIsActive
+22:06:57.547 INFO  step: click Submit button
+22:06:57.547 INFO  UserModal.submit
+22:06:57.815 INFO  step: assert user form closed
+22:06:57.815 DEBUG UserModal.waitForClosed
+22:06:57.911 INFO  step: assert success toast | {"text":"User added"}
+22:06:57.914 INFO  step: assert test user status | {"username":"e2e_newuser_mq1cuyvr","status":"Active"}
+22:06:57.918 INFO  ■ Scenario end

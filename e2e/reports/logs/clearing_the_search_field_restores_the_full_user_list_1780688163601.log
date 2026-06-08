@@ -1,0 +1,14 @@
+21:36:03.602 INFO  ▶ Scenario start: "Clearing the search field restores the full user list"
+21:36:03.640 INFO  step: I am on the login page
+21:36:03.640 INFO  LoginPage.goto
+21:36:03.680 INFO  step: fill login form with admin credentials
+21:36:03.680 DEBUG LoginPage.fillUsername | {"value":"admin"}
+21:36:03.694 DEBUG LoginPage.fillPassword
+21:36:03.701 INFO  step: click Login button
+21:36:03.701 INFO  LoginPage.clickLoginButton
+21:36:03.735 INFO  step: assert dashboard visible
+21:36:03.735 DEBUG LoginPage.waitForDashboard
+21:36:13.749 ERROR LoginPage.waitForDashboard timed out | {"actualUrl":"http://localhost:3000/login"}
+21:36:13.750 ERROR Dashboard not visible | {"error":"Expected navigation to \"/dashboard\" but ended up at \"http://localhost:3000/login\". Check server status or credentials."}
+21:36:13.750 ERROR FAILED: "Clearing the search field restores the full user list"
+21:36:13.776 INFO  ■ Scenario end

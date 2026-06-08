@@ -1,0 +1,25 @@
+22:07:09.120 INFO  ▶ Scenario start: "Cancelling the Edit User form discards changes"
+22:07:09.153 INFO  step: I am on the login page
+22:07:09.154 INFO  LoginPage.goto
+22:07:09.186 INFO  step: fill login form with admin credentials
+22:07:09.186 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:07:09.196 DEBUG LoginPage.fillPassword
+22:07:09.201 INFO  step: click Login button
+22:07:09.201 INFO  LoginPage.clickLoginButton
+22:07:09.241 INFO  step: assert dashboard visible
+22:07:09.241 DEBUG LoginPage.waitForDashboard
+22:07:09.308 DEBUG DashboardPage.waitForLoad
+22:07:09.355 INFO  step: create test user via API
+22:07:09.417 DEBUG DashboardPage.waitForLoad
+22:07:09.449 DEBUG test user created | {"id":121,"username":"e2e_testuser_mq1cv80x"}
+22:07:09.449 INFO  step: click Edit for test user | {"username":"e2e_testuser_mq1cv80x"}
+22:07:09.449 INFO  DashboardPage.clickEditFor | {"username":"e2e_testuser_mq1cv80x"}
+22:07:09.475 INFO  step: assert Edit User form visible
+22:07:09.475 DEBUG UserModal.waitForOpen
+22:07:09.481 INFO  step: click Cancel in form
+22:07:09.481 INFO  UserModal.cancel
+22:07:09.724 INFO  step: assert user form closed
+22:07:09.724 DEBUG UserModal.waitForClosed
+22:07:09.727 INFO  cleanup: deleting test users | {"ids":[121]}
+22:07:09.800 DEBUG cleanup: deleted user | {"id":121}
+22:07:09.811 INFO  ■ Scenario end

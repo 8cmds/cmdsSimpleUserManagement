@@ -1,0 +1,14 @@
+21:31:18.880 INFO  ▶ Scenario start: "Cancelling the delete dialog leaves the user unchanged"
+21:31:18.925 INFO  step: I am on the login page
+21:31:18.926 INFO  LoginPage.goto
+21:31:18.978 INFO  step: fill login form with admin credentials
+21:31:18.978 DEBUG LoginPage.fillUsername | {"value":"admin"}
+21:31:18.992 DEBUG LoginPage.fillPassword
+21:31:18.999 INFO  step: click Login button
+21:31:18.999 INFO  LoginPage.clickLoginButton
+21:31:19.048 INFO  step: assert dashboard visible
+21:31:19.049 DEBUG LoginPage.waitForDashboard
+21:31:29.064 ERROR LoginPage.waitForDashboard timed out | {"actualUrl":"http://localhost:3000/login"}
+21:31:29.065 ERROR Dashboard not visible | {"error":"Expected navigation to \"/dashboard\" but ended up at \"http://localhost:3000/login\". Check server status or credentials."}
+21:31:29.068 ERROR FAILED: "Cancelling the delete dialog leaves the user unchanged"
+21:31:29.111 INFO  ■ Scenario end

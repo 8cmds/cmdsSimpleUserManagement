@@ -1,0 +1,14 @@
+21:55:46.795 INFO  ▶ Scenario start: "The Delete button for the admin's own account is disabled"
+21:55:46.837 INFO  step: I am on the login page
+21:55:46.837 INFO  LoginPage.goto
+21:55:46.884 INFO  step: fill login form with admin credentials
+21:55:46.884 DEBUG LoginPage.fillUsername | {"value":"admin"}
+21:55:46.897 DEBUG LoginPage.fillPassword
+21:55:46.903 INFO  step: click Login button
+21:55:46.903 INFO  LoginPage.clickLoginButton
+21:55:46.937 INFO  step: assert dashboard visible
+21:55:46.937 DEBUG LoginPage.waitForDashboard
+21:55:47.009 DEBUG DashboardPage.waitForLoad
+21:55:47.051 INFO  step: assert delete button disabled | {"username":"admin"}
+21:55:47.051 DEBUG DashboardPage.waitForLoad
+21:55:47.070 INFO  ■ Scenario end

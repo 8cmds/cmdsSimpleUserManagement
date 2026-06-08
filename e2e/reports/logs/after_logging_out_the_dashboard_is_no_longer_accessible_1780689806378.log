@@ -1,0 +1,15 @@
+22:03:26.379 INFO  ▶ Scenario start: "After logging out the dashboard is no longer accessible"
+22:03:26.413 INFO  step: I am logged in as admin
+22:03:26.413 INFO  LoginPage.goto
+22:03:26.463 INFO  LoginPage.login | {"username":"admin"}
+22:03:26.463 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:03:26.476 DEBUG LoginPage.fillPassword
+22:03:26.482 INFO  LoginPage.clickLoginButton
+22:03:26.516 DEBUG LoginPage.waitForDashboard
+22:03:26.583 DEBUG DashboardPage.waitForLoad
+22:03:26.627 INFO  step: click Logout button
+22:03:26.627 INFO  DashboardPage.logout
+22:03:26.688 INFO  step: assert on login page
+22:03:26.697 INFO  step: navigate to | {"path":"/dashboard"}
+22:03:26.704 INFO  step: assert on login page
+22:03:26.713 INFO  ■ Scenario end

@@ -1,0 +1,27 @@
+22:03:21.644 INFO  ▶ Scenario start: "Editing a user to use an invalid email address shows an error"
+22:03:21.683 INFO  step: I am on the login page
+22:03:21.683 INFO  LoginPage.goto
+22:03:21.732 INFO  step: fill login form with admin credentials
+22:03:21.732 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:03:21.745 DEBUG LoginPage.fillPassword
+22:03:21.752 INFO  step: click Login button
+22:03:21.752 INFO  LoginPage.clickLoginButton
+22:03:21.786 INFO  step: assert dashboard visible
+22:03:21.786 DEBUG LoginPage.waitForDashboard
+22:03:21.853 DEBUG DashboardPage.waitForLoad
+22:03:21.893 INFO  step: create test user via API
+22:03:21.964 DEBUG DashboardPage.waitForLoad
+22:03:21.993 DEBUG test user created | {"id":95,"username":"e2e_testuser_mq1cqcia"}
+22:03:21.993 INFO  step: click Edit for test user | {"username":"e2e_testuser_mq1cqcia"}
+22:03:21.994 INFO  DashboardPage.clickEditFor | {"username":"e2e_testuser_mq1cqcia"}
+22:03:22.033 INFO  step: assert Edit User form visible
+22:03:22.033 DEBUG UserModal.waitForOpen
+22:03:22.038 INFO  step: fill email field | {"email":"not-a-valid-email"}
+22:03:22.038 DEBUG UserModal.fillEmail | {"value":"not-a-valid-email"}
+22:03:22.044 INFO  step: click Submit button
+22:03:22.044 INFO  UserModal.submit
+22:03:22.287 INFO  step: assert email field error Invalid email format
+22:03:22.292 INFO  step: assert user form remains open
+22:03:22.302 INFO  cleanup: deleting test users | {"ids":[95]}
+22:03:22.371 DEBUG cleanup: deleted user | {"id":95}
+22:03:22.373 INFO  ■ Scenario end

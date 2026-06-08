@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="login-wrapper">
+    <div class="login-card">
+      <h1>User Management</h1>
+      <p class="subtitle">Sign in to the panel</p>
+
+      <div id="login-error" class="alert alert-error" style="display:none"></div>
+
+      <form id="login-form" novalidate autocomplete="on">
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username"
+                 autocomplete="username" placeholder="admin" required autofocus spellcheck="false">
+          <div class="field-error" id="err-username">Enter your username</div>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password"
+                 autocomplete="current-password" placeholder="••••••••" required>
+          <div class="field-error" id="err-password">Enter your password</div>
+        </div>
+
+        <button type="submit" id="login-btn" class="btn btn-primary btn-full" style="margin-top:.25rem">
+          <span class="spinner"></span>
+          <span class="btn-label">Sign in</span>
+        </button>
+      </form>
+
+      <p style="margin-top:1.25rem;font-size:.75rem;color:var(--muted);text-align:center">
+        Default login: <strong style="color:var(--text)">admin</strong> /
+        <strong style="color:var(--text)">Admin123!</strong>
+      </p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const form   = document.getElementById('login-form');
+      const btn    = document.getElementById('login-btn');
+      const errBox = document.getElementById('login-error');
+
+      function showError(msg) { errBox.textContent = msg; errBox.style.display = 'block'; }
+      function hideError()    { errBox.style.display = 'none'; }
+      function fieldErr(id, show) {
+        document.getElementById(id).classList.toggle('visible', show);
+      }
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        hideError();
+
+        const username = document.getElementById('username').value.trim();
+        const password = document.getElementById('password').value;
+
+        fieldErr('err-username', !username);
+        fieldErr('err-password', !password);
+        if (!username || !password) return;
+
+        btn.classList.add('loading');
+        btn.disabled = true;
+
+        try {
+          const res = await fetch('/login', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: new URLSearchParams({ username, password }),
+            redirect: 'manual',
+          });
+
+          if (res.type === 'opaqueredirect' || res.status === 302 || res.status === 0) {
+            window.location.href = '/dashboard';
+            return;
+          }
+
+          const data = await res.json().catch(() => null);
+          showError(data?.error ?? 'Invalid credentials');
+        } catch {
+          showError('Connection error');
+        } finally {
+          btn.classList.remove('loading');
+          btn.disabled = false;
+        }
+      });
+
+      ['username', 'password'].forEach(function (id) {
+        document.getElementById(id).addEventListener('input', function () {
+          fieldErr('err-' + id, false);
+          hideError();
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

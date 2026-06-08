@@ -1,0 +1,33 @@
+22:03:32.667 INFO  ▶ Scenario start: "A deactivated user is blocked from logging in"
+22:03:32.714 INFO  step: I am on the login page
+22:03:32.714 INFO  LoginPage.goto
+22:03:32.748 INFO  step: fill login form with admin credentials
+22:03:32.749 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:03:32.760 DEBUG LoginPage.fillPassword
+22:03:32.764 INFO  step: click Login button
+22:03:32.764 INFO  LoginPage.clickLoginButton
+22:03:32.801 INFO  step: assert dashboard visible
+22:03:32.801 DEBUG LoginPage.waitForDashboard
+22:03:32.873 DEBUG DashboardPage.waitForLoad
+22:03:32.909 INFO  step: there is an active test user with specific password
+22:03:32.970 DEBUG DashboardPage.waitForLoad
+22:03:33.001 DEBUG active test user created | {"id":105,"username":"e2e_testuser_mq1cql0q"}
+22:03:33.001 INFO  step: click Deactivate for test user | {"username":"e2e_testuser_mq1cql0q"}
+22:03:33.001 INFO  DashboardPage.clickDeactivateFor | {"username":"e2e_testuser_mq1cql0q"}
+22:03:33.034 INFO  step: confirm action
+22:03:33.034 INFO  ConfirmDialog.confirm
+22:03:33.273 DEBUG ConfirmDialog.waitForClosed
+22:03:33.277 INFO  step: click Logout button
+22:03:33.277 INFO  DashboardPage.logout
+22:03:33.338 INFO  step: I am on the login page
+22:03:33.338 INFO  LoginPage.goto
+22:03:33.360 INFO  step: fill login form with stored credentials
+22:03:33.360 DEBUG LoginPage.fillUsername | {"value":"e2e_testuser_mq1cql0q"}
+22:03:33.368 DEBUG LoginPage.fillPassword
+22:03:33.374 INFO  step: click Login button
+22:03:33.374 INFO  LoginPage.clickLoginButton
+22:03:33.426 INFO  step: assert login error Account is inactive
+22:03:33.532 INFO  step: assert still on login page
+22:03:33.535 INFO  cleanup: deleting test users | {"ids":[105]}
+22:03:33.725 DEBUG cleanup: deleted user | {"id":105}
+22:03:33.726 INFO  ■ Scenario end

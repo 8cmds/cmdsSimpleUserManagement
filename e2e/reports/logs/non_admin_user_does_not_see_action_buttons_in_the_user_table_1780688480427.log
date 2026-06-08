@@ -1,0 +1,6 @@
+21:41:20.428 INFO  ▶ Scenario start: "Non-admin user does not see action buttons in the user table"
+21:41:20.469 INFO  step: there is an active non-admin user in the system
+21:41:20.502 DEBUG api-helpers.loginAsAdmin
+21:41:50.484 ERROR FAILED: "Non-admin user does not see action buttons in the user table"
+21:41:50.524 INFO  ■ Scenario end
+21:41:50.593 ERROR api-helpers.loginAsAdmin failed | {"actualUrl":"http://localhost:3000/login"}

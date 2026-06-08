@@ -1,0 +1,24 @@
+22:03:10.366 INFO  ▶ Scenario start: "Adding a user with a duplicate username shows an error"
+22:03:10.403 INFO  step: I am on the login page
+22:03:10.404 INFO  LoginPage.goto
+22:03:10.444 INFO  step: fill login form with admin credentials
+22:03:10.444 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:03:10.456 DEBUG LoginPage.fillPassword
+22:03:10.462 INFO  step: click Login button
+22:03:10.462 INFO  LoginPage.clickLoginButton
+22:03:10.501 INFO  step: assert dashboard visible
+22:03:10.501 DEBUG LoginPage.waitForDashboard
+22:03:10.561 DEBUG DashboardPage.waitForLoad
+22:03:10.596 INFO  step: click Add User button
+22:03:10.596 INFO  DashboardPage.clickAddUser
+22:03:10.633 INFO  step: assert Add User form visible
+22:03:10.633 DEBUG UserModal.waitForOpen
+22:03:10.639 INFO  step: fill username field in form | {"value":"admin"}
+22:03:10.639 DEBUG UserModal.fillUsername | {"value":"admin"}
+22:03:10.644 INFO  step: fill password in form
+22:03:10.644 DEBUG UserModal.fillPassword
+22:03:10.650 INFO  step: click Submit button
+22:03:10.650 INFO  UserModal.submit
+22:03:10.900 INFO  step: assert form error Username is already taken
+22:03:10.969 INFO  step: assert user form remains open
+22:03:10.980 INFO  ■ Scenario end

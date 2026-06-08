@@ -1,0 +1,10 @@
+21:34:31.848 INFO  ▶ Scenario start: "Submitting the form with an empty username shows a validation error"
+21:34:31.884 INFO  step: I am on the login page
+21:34:31.884 INFO  LoginPage.goto
+21:34:31.921 INFO  step: enter password
+21:34:31.921 DEBUG LoginPage.fillPassword
+21:34:31.934 INFO  step: click Login button
+21:34:31.934 INFO  LoginPage.clickLoginButton
+21:34:31.972 INFO  step: assert username validation error visible
+21:34:31.977 INFO  step: assert still on login page
+21:34:31.983 INFO  ■ Scenario end

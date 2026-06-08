@@ -1,0 +1,18 @@
+22:02:45.214 INFO  ▶ Scenario start: "Login with a deactivated account is blocked"
+22:02:45.252 INFO  step: there is an inactive user in the system
+22:02:45.286 DEBUG api-helpers.loginAsAdmin
+22:02:45.438 INFO  api-helpers.apiCreateUser | {"username":"e2e_inactiveuser_mq1cpkeb"}
+22:02:45.512 DEBUG api-helpers.apiCreateUser succeeded | {"id":68}
+22:02:45.512 DEBUG inactive user created | {"id":68,"username":"e2e_inactiveuser_mq1cpkeb"}
+22:02:45.515 INFO  step: I am on the login page
+22:02:45.515 INFO  LoginPage.goto
+22:02:45.555 INFO  step: fill login form with stored credentials
+22:02:45.555 DEBUG LoginPage.fillUsername | {"value":"e2e_inactiveuser_mq1cpkeb"}
+22:02:45.569 DEBUG LoginPage.fillPassword
+22:02:45.575 INFO  step: click Login button
+22:02:45.575 INFO  LoginPage.clickLoginButton
+22:02:45.620 INFO  step: assert login error Account is inactive
+22:02:45.718 INFO  step: assert still on login page
+22:02:45.720 INFO  cleanup: deleting test users | {"ids":[68]}
+22:02:45.939 DEBUG cleanup: deleted user | {"id":68}
+22:02:45.941 INFO  ■ Scenario end

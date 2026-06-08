@@ -1,0 +1,14 @@
+22:03:32.411 INFO  ▶ Scenario start: "The Deactivate button for the admin's own account is disabled"
+22:03:32.447 INFO  step: I am on the login page
+22:03:32.447 INFO  LoginPage.goto
+22:03:32.486 INFO  step: fill login form with admin credentials
+22:03:32.486 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:03:32.498 DEBUG LoginPage.fillPassword
+22:03:32.504 INFO  step: click Login button
+22:03:32.504 INFO  LoginPage.clickLoginButton
+22:03:32.535 INFO  step: assert dashboard visible
+22:03:32.535 DEBUG LoginPage.waitForDashboard
+22:03:32.601 DEBUG DashboardPage.waitForLoad
+22:03:32.642 INFO  step: assert deactivate button disabled | {"username":"admin"}
+22:03:32.642 DEBUG DashboardPage.waitForLoad
+22:03:32.661 INFO  ■ Scenario end

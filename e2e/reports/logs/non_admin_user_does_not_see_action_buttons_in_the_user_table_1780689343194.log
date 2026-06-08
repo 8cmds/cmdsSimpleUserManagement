@@ -1,0 +1,21 @@
+21:55:43.194 INFO  ▶ Scenario start: "Non-admin user does not see action buttons in the user table"
+21:55:43.234 INFO  step: there is an active non-admin user in the system
+21:55:43.274 DEBUG api-helpers.loginAsAdmin
+21:55:43.444 INFO  api-helpers.apiCreateUser | {"username":"e2e_nonadmin_mq1cgirl"}
+21:55:43.520 DEBUG api-helpers.apiCreateUser succeeded | {"id":24}
+21:55:43.521 DEBUG non-admin user created | {"id":24,"username":"e2e_nonadmin_mq1cgirl"}
+21:55:43.525 INFO  step: I am on the login page
+21:55:43.525 INFO  LoginPage.goto
+21:55:43.567 INFO  step: fill login form with stored credentials
+21:55:43.567 DEBUG LoginPage.fillUsername | {"value":"e2e_nonadmin_mq1cgirl"}
+21:55:43.581 DEBUG LoginPage.fillPassword
+21:55:43.587 INFO  step: click Login button
+21:55:43.587 INFO  LoginPage.clickLoginButton
+21:55:43.620 INFO  step: assert dashboard visible
+21:55:43.621 DEBUG LoginPage.waitForDashboard
+21:55:43.693 DEBUG DashboardPage.waitForLoad
+21:55:43.730 INFO  step: assert no action buttons in table
+21:55:43.730 DEBUG DashboardPage.waitForLoad
+21:55:43.750 INFO  cleanup: deleting test users | {"ids":[24]}
+21:55:43.828 DEBUG cleanup: deleted user | {"id":24}
+21:55:43.834 INFO  ■ Scenario end

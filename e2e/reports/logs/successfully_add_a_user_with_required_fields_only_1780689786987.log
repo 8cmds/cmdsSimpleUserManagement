@@ -1,0 +1,29 @@
+22:03:06.993 INFO  ▶ Scenario start: "Successfully add a user with required fields only"
+22:03:07.045 INFO  step: I am on the login page
+22:03:07.045 INFO  LoginPage.goto
+22:03:07.098 INFO  step: fill login form with admin credentials
+22:03:07.098 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:03:07.109 DEBUG LoginPage.fillPassword
+22:03:07.115 INFO  step: click Login button
+22:03:07.115 INFO  LoginPage.clickLoginButton
+22:03:07.152 INFO  step: assert dashboard visible
+22:03:07.153 DEBUG LoginPage.waitForDashboard
+22:03:07.216 DEBUG DashboardPage.waitForLoad
+22:03:07.254 INFO  step: click Add User button
+22:03:07.255 INFO  DashboardPage.clickAddUser
+22:03:07.267 INFO  step: assert Add User form visible
+22:03:07.267 DEBUG UserModal.waitForOpen
+22:03:07.274 INFO  step: fill required user fields
+22:03:07.274 DEBUG UserModal.fillUsername | {"value":"e2e_newuser_mq1cq17l"}
+22:03:07.280 DEBUG UserModal.fillPassword
+22:03:07.287 DEBUG required fields filled | {"username":"e2e_newuser_mq1cq17l"}
+22:03:07.288 INFO  step: click Submit button
+22:03:07.288 INFO  UserModal.submit
+22:03:07.540 INFO  step: assert user form closed
+22:03:07.541 DEBUG UserModal.waitForClosed
+22:03:07.643 INFO  step: assert success toast | {"text":"User added"}
+22:03:07.647 INFO  step: assert test user appears | {"username":"e2e_newuser_mq1cq17l"}
+22:03:07.657 DEBUG tracked modal-created user ID | {"id":77}
+22:03:07.657 INFO  cleanup: deleting test users | {"ids":[77]}
+22:03:07.740 DEBUG cleanup: deleted user | {"id":77}
+22:03:07.743 INFO  ■ Scenario end

@@ -1,0 +1,14 @@
+22:02:44.514 INFO  ▶ Scenario start: "An already authenticated user navigating to the login page is redirected"
+22:02:44.552 INFO  step: I am logged in as admin
+22:02:44.552 INFO  LoginPage.goto
+22:02:44.591 INFO  LoginPage.login | {"username":"admin"}
+22:02:44.591 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:02:44.604 DEBUG LoginPage.fillPassword
+22:02:44.609 INFO  LoginPage.clickLoginButton
+22:02:44.635 DEBUG LoginPage.waitForDashboard
+22:02:44.693 DEBUG DashboardPage.waitForLoad
+22:02:44.730 INFO  step: navigate to | {"path":"/login"}
+22:02:44.741 INFO  step: assert dashboard visible
+22:02:44.741 DEBUG LoginPage.waitForDashboard
+22:02:44.742 DEBUG DashboardPage.waitForLoad
+22:02:44.767 INFO  ■ Scenario end

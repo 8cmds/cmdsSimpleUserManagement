@@ -1,0 +1,6 @@
+21:30:38.622 INFO  ▶ Scenario start: "Non-admin user cannot delete a user via the REST API"
+21:30:38.658 INFO  step: there is an active non-admin user in the system
+21:30:38.696 DEBUG api-helpers.loginAsAdmin
+21:31:08.659 ERROR FAILED: "Non-admin user cannot delete a user via the REST API"
+21:31:08.708 INFO  ■ Scenario end
+21:31:08.766 ERROR api-helpers.loginAsAdmin failed | {"actualUrl":"http://localhost:3000/login"}

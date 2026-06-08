@@ -1,0 +1,4 @@
+21:55:55.741 INFO  ▶ Scenario start: "Accessing a profile page without a session redirects to the login page"
+21:55:55.776 INFO  step: navigate to | {"path":"/profile/1"}
+21:55:55.793 INFO  step: assert on login page
+21:55:55.817 INFO  ■ Scenario end

@@ -1,0 +1,12 @@
+21:45:23.080 INFO  ▶ Scenario start: "An already authenticated user navigating to the login page is redirected"
+21:45:23.118 INFO  step: I am logged in as admin
+21:45:23.118 INFO  LoginPage.goto
+21:45:23.160 INFO  LoginPage.login | {"username":"admin"}
+21:45:23.160 DEBUG LoginPage.fillUsername | {"value":"admin"}
+21:45:23.172 DEBUG LoginPage.fillPassword
+21:45:23.178 INFO  LoginPage.clickLoginButton
+21:45:23.212 DEBUG LoginPage.waitForDashboard
+21:45:33.214 ERROR LoginPage.waitForDashboard timed out | {"actualUrl":"http://localhost:3000/login"}
+21:45:33.214 ERROR Failed to log in as admin | {"error":"Expected navigation to \"/dashboard\" but ended up at \"http://localhost:3000/login\". Check server status or credentials."}
+21:45:33.215 ERROR FAILED: "An already authenticated user navigating to the login page is redirected"
+21:45:33.235 INFO  ■ Scenario end

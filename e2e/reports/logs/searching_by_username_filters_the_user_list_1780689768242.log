@@ -1,0 +1,21 @@
+22:02:48.243 INFO  ▶ Scenario start: "Searching by username filters the user list"
+22:02:48.278 INFO  step: I am on the login page
+22:02:48.278 INFO  LoginPage.goto
+22:02:48.318 INFO  step: fill login form with admin credentials
+22:02:48.318 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:02:48.330 DEBUG LoginPage.fillPassword
+22:02:48.337 INFO  step: click Login button
+22:02:48.338 INFO  LoginPage.clickLoginButton
+22:02:48.370 INFO  step: assert dashboard visible
+22:02:48.370 DEBUG LoginPage.waitForDashboard
+22:02:48.432 DEBUG DashboardPage.waitForLoad
+22:02:48.468 INFO  step: create test user via API
+22:02:48.545 DEBUG DashboardPage.waitForLoad
+22:02:48.572 DEBUG test user created | {"id":70,"username":"e2e_testuser_mq1cpmqd"}
+22:02:48.573 INFO  step: search for test user | {"username":"e2e_testuser_mq1cpmqd"}
+22:02:48.573 INFO  DashboardPage.search | {"query":"e2e_testuser_mq1cpmqd"}
+22:02:48.894 INFO  step: assert test user appears | {"username":"e2e_testuser_mq1cpmqd"}
+22:02:48.899 INFO  step: assert stats show exactly N users | {"expectedCount":1}
+22:02:48.902 INFO  cleanup: deleting test users | {"ids":[70]}
+22:02:48.972 DEBUG cleanup: deleted user | {"id":70}
+22:02:48.974 INFO  ■ Scenario end

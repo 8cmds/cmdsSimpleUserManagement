@@ -1,0 +1,16 @@
+22:02:46.591 INFO  ▶ Scenario start: "Administrator can log out and is redirected to the login page"
+22:02:46.626 INFO  step: I am on the login page
+22:02:46.626 INFO  LoginPage.goto
+22:02:46.667 INFO  step: fill login form with admin credentials
+22:02:46.667 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:02:46.680 DEBUG LoginPage.fillPassword
+22:02:46.686 INFO  step: click Login button
+22:02:46.686 INFO  LoginPage.clickLoginButton
+22:02:46.720 INFO  step: assert dashboard visible
+22:02:46.720 DEBUG LoginPage.waitForDashboard
+22:02:46.786 DEBUG DashboardPage.waitForLoad
+22:02:46.825 INFO  step: click Logout button
+22:02:46.825 INFO  DashboardPage.logout
+22:02:46.873 INFO  step: assert on login page
+22:02:46.884 INFO  step: assert login page heading
+22:02:46.889 INFO  ■ Scenario end

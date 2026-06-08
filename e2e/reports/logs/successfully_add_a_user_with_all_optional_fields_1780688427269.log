@@ -1,0 +1,33 @@
+21:40:27.270 INFO  ▶ Scenario start: "Successfully add a user with all optional fields"
+21:40:27.314 INFO  step: I am on the login page
+21:40:27.314 INFO  LoginPage.goto
+21:40:27.350 INFO  step: fill login form with admin credentials
+21:40:27.350 DEBUG LoginPage.fillUsername | {"value":"admin"}
+21:40:27.362 DEBUG LoginPage.fillPassword
+21:40:27.368 INFO  step: click Login button
+21:40:27.368 INFO  LoginPage.clickLoginButton
+21:40:27.406 INFO  step: assert dashboard visible
+21:40:27.406 DEBUG LoginPage.waitForDashboard
+21:40:27.477 DEBUG DashboardPage.waitForLoad
+21:40:27.504 INFO  step: click Add User button
+21:40:27.504 INFO  DashboardPage.clickAddUser
+21:40:27.541 INFO  step: assert Add User form visible
+21:40:27.541 DEBUG UserModal.waitForOpen
+21:40:27.547 INFO  step: fill required user fields
+21:40:27.547 DEBUG UserModal.fillUsername | {"value":"e2e_newuser_mq1bww1e"}
+21:40:27.553 DEBUG UserModal.fillPassword
+21:40:27.559 DEBUG required fields filled | {"username":"e2e_newuser_mq1bww1e"}
+21:40:27.560 INFO  step: fill email field | {"email":"e2e_full@example.com"}
+21:40:27.560 DEBUG UserModal.fillEmail | {"value":"e2e_full@example.com"}
+21:40:27.567 INFO  step: fill first name | {"value":"John"}
+21:40:27.567 DEBUG UserModal.fillFirstName | {"value":"John"}
+21:40:27.575 INFO  step: fill last name | {"value":"Doe"}
+21:40:27.576 DEBUG UserModal.fillLastName | {"value":"Doe"}
+21:40:27.581 INFO  step: click Submit button
+21:40:27.581 INFO  UserModal.submit
+21:40:27.827 INFO  step: assert user form closed
+21:40:27.827 DEBUG UserModal.waitForClosed
+21:40:35.837 ERROR UserModal.waitForClosed timed out – modal is still open
+21:40:35.838 ERROR User form did not close | {"error":"UserModal: expected to be closed — expect(locator).not.toHaveClass(expected) failed\n\nLocator: locator('#modal-overlay')\nExpected pattern: not /open/\nReceived string: \"modal-overlay open\"\nTimeout: 8000ms\n\nCall log:\n  - Expect \"to.have.class\" with timeout 8000ms\n  - waiting for locator('#modal-overlay')\n    20 × locator resolved to <div role=\"dialog\" aria-modal=\"true\" id=\"modal-overlay\" class=\"modal-overlay open\" aria-labelledby=\"modal-title\">…</div>\n       - unexpected value \"modal-overlay open\"\n"}
+21:40:35.840 ERROR FAILED: "Successfully add a user with all optional fields"
+21:40:35.899 INFO  ■ Scenario end

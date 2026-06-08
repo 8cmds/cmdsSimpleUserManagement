@@ -1,0 +1,22 @@
+21:55:56.128 INFO  ▶ Scenario start: "Regular user can log out and is redirected to the login page"
+21:55:56.166 INFO  step: there is an active user in the system
+21:55:56.207 DEBUG api-helpers.loginAsAdmin
+21:55:56.353 INFO  api-helpers.apiCreateUser | {"username":"e2e_activeuser_mq1cgsqu"}
+21:55:56.422 DEBUG api-helpers.apiCreateUser succeeded | {"id":40}
+21:55:56.422 DEBUG active user created | {"id":40,"username":"e2e_activeuser_mq1cgsqu"}
+21:55:56.426 INFO  step: I am on the login page
+21:55:56.426 INFO  LoginPage.goto
+21:55:56.473 INFO  step: fill login form with stored credentials
+21:55:56.473 DEBUG LoginPage.fillUsername | {"value":"e2e_activeuser_mq1cgsqu"}
+21:55:56.489 DEBUG LoginPage.fillPassword
+21:55:56.496 INFO  step: click Login button
+21:55:56.496 INFO  LoginPage.clickLoginButton
+21:55:56.536 INFO  step: assert dashboard visible
+21:55:56.536 DEBUG LoginPage.waitForDashboard
+21:55:56.603 DEBUG DashboardPage.waitForLoad
+21:55:56.632 INFO  step: click Logout button
+21:55:56.632 INFO  DashboardPage.logout
+21:55:56.688 INFO  step: assert on login page
+21:55:56.699 INFO  cleanup: deleting test users | {"ids":[40]}
+21:55:56.904 DEBUG cleanup: deleted user | {"id":40}
+21:55:56.906 INFO  ■ Scenario end

@@ -1,0 +1,26 @@
+22:02:52.833 INFO  ▶ Scenario start: "Activating an inactive user changes their status to Active"
+22:02:52.865 INFO  step: I am on the login page
+22:02:52.865 INFO  LoginPage.goto
+22:02:52.900 INFO  step: fill login form with admin credentials
+22:02:52.900 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:02:52.912 DEBUG LoginPage.fillPassword
+22:02:52.917 INFO  step: click Login button
+22:02:52.917 INFO  LoginPage.clickLoginButton
+22:02:52.955 INFO  step: assert dashboard visible
+22:02:52.955 DEBUG LoginPage.waitForDashboard
+22:02:53.017 DEBUG DashboardPage.waitForLoad
+22:02:53.061 INFO  step: create inactive test user
+22:02:53.128 DEBUG DashboardPage.waitForLoad
+22:02:53.152 DEBUG inactive test user created | {"id":75,"username":"e2e_inactivetest_mq1cpq9t"}
+22:02:53.153 INFO  step: click Activate for test user | {"username":"e2e_inactivetest_mq1cpq9t"}
+22:02:53.153 INFO  DashboardPage.clickActivateFor | {"username":"e2e_inactivetest_mq1cpq9t"}
+22:02:53.186 INFO  step: assert confirmation dialog visible
+22:02:53.186 DEBUG ConfirmDialog.waitForOpen
+22:02:53.190 INFO  step: confirm action
+22:02:53.190 INFO  ConfirmDialog.confirm
+22:02:53.417 DEBUG ConfirmDialog.waitForClosed
+22:02:53.420 INFO  step: assert success toast | {"text":"activated"}
+22:02:53.484 INFO  step: assert status badge | {"username":"e2e_inactivetest_mq1cpq9t","status":"Active"}
+22:02:53.488 INFO  cleanup: deleting test users | {"ids":[75]}
+22:02:53.562 DEBUG cleanup: deleted user | {"id":75}
+22:02:53.570 INFO  ■ Scenario end

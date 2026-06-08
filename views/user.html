@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile — User Management</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-user-id="__USER_ID__" data-username="__USERNAME__" data-is-admin="__IS_ADMIN__">
+
+  <header class="header">
+    <span class="header-brand">User Management</span>
+    <div class="header-right">
+      <span class="user-info">Logged in as <strong>__USERNAME__</strong></span>
+      <form action="/logout" method="POST" style="margin:0">
+        <button type="submit" class="btn btn-ghost btn-sm">Log out</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="main">
+    <div style="margin-bottom:1.25rem">
+      <a href="/dashboard" class="btn btn-ghost btn-sm">← Back to users</a>
+    </div>
+
+    <div id="profile-content">
+      <p class="empty-state">Loading…</p>
+    </div>
+  </main>
+
+  <div id="toast-container" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const profileId = parseInt(location.pathname.split('/').pop(), 10);
+
+      function esc(str) {
+        return String(str ?? '')
+          .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+      }
+
+      function dash(val) {
+        return val ? esc(val) : '<span class="col-muted">—</span>';
+      }
+
+      function render(u) {
+        const rows = [
+          ['Username',   esc(u.username)],
+          ['Email',      dash(u.email)],
+          ['First name', dash(u.first_name)],
+          ['Last name',  dash(u.last_name)],
+          ['Role',       u.is_admin
+            ? '<span class="badge badge-blue">Admin</span>'
+            : '<span class="badge badge-gray">User</span>'],
+          ['Status',     u.is_active
+            ? '<span class="badge badge-green">Active</span>'
+            : '<span class="badge badge-red">Inactive</span>'],
+          ['Created',    u.created_at
+            ? new Date(u.created_at).toLocaleString()
+            : '<span class="col-muted">—</span>'],
+        ];
+
+        document.getElementById('profile-content').innerHTML = `
+          <h1 class="page-title">${esc(u.username)}</h1>
+          <p class="page-subtitle">User profile</p>
+          <div class="table-wrapper" style="max-width:520px">
+            <table>
+              <tbody>
+                ${rows.map(([label, value]) => `
+                  <tr>
+                    <td style="color:var(--muted);font-size:.8125rem;width:110px">${label}</td>
+                    <td>${value}</td>
+                  </tr>`).join('')}
+              </tbody>
+            </table>
+          </div>`;
+      }
+
+      async function load() {
+        try {
+          const res = await fetch(`/users/${profileId}`);
+          if (res.redirected && res.url.includes('/login')) {
+            window.location.href = '/login';
+            return;
+          }
+          if (!res.ok) {
+            document.getElementById('profile-content').innerHTML =
+              `<p class="empty-state">${res.status === 404 ? 'User not found.' : 'Failed to load profile.'}</p>`;
+            return;
+          }
+          render(await res.json());
+        } catch {
+          document.getElementById('profile-content').innerHTML =
+            '<p class="empty-state">Connection error.</p>';
+        }
+      }
+
+      if (isNaN(profileId)) {
+        document.getElementById('profile-content').innerHTML =
+          '<p class="empty-state">Invalid user ID.</p>';
+      } else {
+        load();
+      }
+    })();
+  </script>
+</body>
+</html>

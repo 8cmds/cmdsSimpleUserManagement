@@ -1,0 +1,26 @@
+22:02:36.720 INFO  ▶ Scenario start: "Successfully delete a user after confirming the dialog"
+22:02:36.757 INFO  step: I am on the login page
+22:02:36.757 INFO  LoginPage.goto
+22:02:36.794 INFO  step: fill login form with admin credentials
+22:02:36.795 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:02:36.805 DEBUG LoginPage.fillPassword
+22:02:36.811 INFO  step: click Login button
+22:02:36.811 INFO  LoginPage.clickLoginButton
+22:02:36.852 INFO  step: assert dashboard visible
+22:02:36.852 DEBUG LoginPage.waitForDashboard
+22:02:36.909 DEBUG DashboardPage.waitForLoad
+22:02:36.945 INFO  step: create test user via API
+22:02:37.009 DEBUG DashboardPage.waitForLoad
+22:02:37.035 DEBUG test user created | {"id":57,"username":"e2e_testuser_mq1cpdud"}
+22:02:37.035 INFO  step: click Delete for test user | {"username":"e2e_testuser_mq1cpdud"}
+22:02:37.036 INFO  DashboardPage.clickDeleteFor | {"username":"e2e_testuser_mq1cpdud"}
+22:02:37.070 INFO  step: assert confirmation dialog visible
+22:02:37.070 DEBUG ConfirmDialog.waitForOpen
+22:02:37.073 INFO  step: confirm action
+22:02:37.073 INFO  ConfirmDialog.confirm
+22:02:37.319 DEBUG ConfirmDialog.waitForClosed
+22:02:37.322 INFO  step: assert success toast | {"text":"deleted"}
+22:02:37.342 INFO  step: assert test user gone | {"username":"e2e_testuser_mq1cpdud"}
+22:02:37.360 INFO  cleanup: deleting test users | {"ids":[57]}
+22:02:37.431 DEBUG cleanup: deleted user | {"id":57}
+22:02:37.439 INFO  ■ Scenario end

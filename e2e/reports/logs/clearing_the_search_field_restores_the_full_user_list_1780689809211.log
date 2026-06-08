@@ -1,0 +1,24 @@
+22:03:29.212 INFO  ▶ Scenario start: "Clearing the search field restores the full user list"
+22:03:29.249 INFO  step: I am on the login page
+22:03:29.249 INFO  LoginPage.goto
+22:03:29.295 INFO  step: fill login form with admin credentials
+22:03:29.295 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:03:29.310 DEBUG LoginPage.fillPassword
+22:03:29.316 INFO  step: click Login button
+22:03:29.316 INFO  LoginPage.clickLoginButton
+22:03:29.351 INFO  step: assert dashboard visible
+22:03:29.351 DEBUG LoginPage.waitForDashboard
+22:03:29.423 DEBUG DashboardPage.waitForLoad
+22:03:29.463 INFO  step: create test user via API
+22:03:29.530 DEBUG DashboardPage.waitForLoad
+22:03:29.559 DEBUG test user created | {"id":102,"username":"e2e_testuser_mq1cqich"}
+22:03:29.559 INFO  step: search for test user | {"username":"e2e_testuser_mq1cqich"}
+22:03:29.559 INFO  DashboardPage.search | {"query":"e2e_testuser_mq1cqich"}
+22:03:29.873 INFO  step: assert stats show exactly N users | {"expectedCount":1}
+22:03:29.878 INFO  step: clear search field
+22:03:29.879 INFO  DashboardPage.search | {"query":""}
+22:03:30.206 INFO  step: assert stats show more than N users | {"minCount":1}
+22:03:30.217 DEBUG total count | {"count":38}
+22:03:30.217 INFO  cleanup: deleting test users | {"ids":[102]}
+22:03:30.290 DEBUG cleanup: deleted user | {"id":102}
+22:03:30.292 INFO  ■ Scenario end

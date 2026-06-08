@@ -1,0 +1,29 @@
+21:28:25.894 INFO  ▶ Scenario start: "Adding a user with a duplicate username shows an error"
+21:28:25.933 INFO  step: I am on the login page
+21:28:25.933 INFO  LoginPage.goto
+21:28:25.982 INFO  step: fill login form with admin credentials
+21:28:25.982 DEBUG LoginPage.fillUsername | {"value":"admin"}
+21:28:25.997 DEBUG LoginPage.fillPassword
+21:28:26.004 INFO  step: click Login button
+21:28:26.004 INFO  LoginPage.clickLoginButton
+21:28:26.036 INFO  step: assert dashboard visible
+21:28:26.036 DEBUG LoginPage.waitForDashboard
+21:28:26.102 DEBUG DashboardPage.waitForLoad
+21:28:26.140 INFO  step: click Add User button
+21:28:26.140 INFO  DashboardPage.clickAddUser
+21:28:26.185 INFO  step: assert Add User form visible
+21:28:26.185 DEBUG UserModal.waitForOpen
+21:28:26.192 INFO  step: create test user via API
+21:28:26.259 DEBUG DashboardPage.waitForLoad
+21:28:26.273 DEBUG test user created | {"id":13,"username":"e2e_testuser_mq1bhff1"}
+21:28:26.274 INFO  step: fill test user username in form | {"username":"e2e_testuser_mq1bhff1"}
+21:28:26.274 DEBUG UserModal.fillUsername | {"value":"e2e_testuser_mq1bhff1"}
+21:28:26.280 INFO  step: fill password in form
+21:28:26.280 DEBUG UserModal.fillPassword
+21:28:26.286 INFO  step: click Submit button
+21:28:26.286 INFO  UserModal.submit
+21:28:56.297 INFO  cleanup: deleting test users | {"ids":[13]}
+21:28:56.301 ERROR Failed to click Submit | {"error":"locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#modal-submit')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"submit\" id=\"modal-submit\" class=\"btn btn-primary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <td>…</td> from <main class=\"main\">…</main> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <td>…</td> from <main class=\"main\">…</main> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <td>…</td> from <main class=\"main\">…</main> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"}
+21:28:56.374 DEBUG cleanup: deleted user | {"id":13}
+21:28:56.376 ERROR FAILED: "Adding a user with a duplicate username shows an error"
+21:28:56.432 INFO  ■ Scenario end

@@ -1,0 +1,35 @@
+22:03:07.752 INFO  ▶ Scenario start: "Successfully add a user with all optional fields"
+22:03:07.787 INFO  step: I am on the login page
+22:03:07.787 INFO  LoginPage.goto
+22:03:07.827 INFO  step: fill login form with admin credentials
+22:03:07.827 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:03:07.840 DEBUG LoginPage.fillPassword
+22:03:07.845 INFO  step: click Login button
+22:03:07.845 INFO  LoginPage.clickLoginButton
+22:03:07.886 INFO  step: assert dashboard visible
+22:03:07.886 DEBUG LoginPage.waitForDashboard
+22:03:07.951 DEBUG DashboardPage.waitForLoad
+22:03:08.002 INFO  step: click Add User button
+22:03:08.002 INFO  DashboardPage.clickAddUser
+22:03:08.033 INFO  step: assert Add User form visible
+22:03:08.033 DEBUG UserModal.waitForOpen
+22:03:08.039 INFO  step: fill required user fields
+22:03:08.039 DEBUG UserModal.fillUsername | {"value":"e2e_newuser_mq1cq1sa"}
+22:03:08.044 DEBUG UserModal.fillPassword
+22:03:08.049 DEBUG required fields filled | {"username":"e2e_newuser_mq1cq1sa"}
+22:03:08.050 INFO  step: fill unique test email | {"email":"e2e_test_mq1cq1sa@example.com"}
+22:03:08.050 DEBUG UserModal.fillEmail | {"value":"e2e_test_mq1cq1sa@example.com"}
+22:03:08.057 INFO  step: fill first name | {"value":"John"}
+22:03:08.058 DEBUG UserModal.fillFirstName | {"value":"John"}
+22:03:08.067 INFO  step: fill last name | {"value":"Doe"}
+22:03:08.067 DEBUG UserModal.fillLastName | {"value":"Doe"}
+22:03:08.073 INFO  step: click Submit button
+22:03:08.074 INFO  UserModal.submit
+22:03:08.330 INFO  step: assert user form closed
+22:03:08.330 DEBUG UserModal.waitForClosed
+22:03:08.420 INFO  step: assert success toast | {"text":"User added"}
+22:03:08.422 INFO  step: assert test user appears | {"username":"e2e_newuser_mq1cq1sa"}
+22:03:08.429 DEBUG tracked modal-created user ID | {"id":78}
+22:03:08.430 INFO  cleanup: deleting test users | {"ids":[78]}
+22:03:08.493 DEBUG cleanup: deleted user | {"id":78}
+22:03:08.501 INFO  ■ Scenario end

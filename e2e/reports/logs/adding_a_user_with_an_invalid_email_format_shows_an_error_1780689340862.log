@@ -1,0 +1,26 @@
+21:55:40.863 INFO  ▶ Scenario start: "Adding a user with an invalid email format shows an error"
+21:55:40.907 INFO  step: I am on the login page
+21:55:40.907 INFO  LoginPage.goto
+21:55:40.949 INFO  step: fill login form with admin credentials
+21:55:40.949 DEBUG LoginPage.fillUsername | {"value":"admin"}
+21:55:40.962 DEBUG LoginPage.fillPassword
+21:55:40.968 INFO  step: click Login button
+21:55:40.968 INFO  LoginPage.clickLoginButton
+21:55:41.006 INFO  step: assert dashboard visible
+21:55:41.006 DEBUG LoginPage.waitForDashboard
+21:55:41.076 DEBUG DashboardPage.waitForLoad
+21:55:41.106 INFO  step: click Add User button
+21:55:41.106 INFO  DashboardPage.clickAddUser
+21:55:41.137 INFO  step: assert Add User form visible
+21:55:41.137 DEBUG UserModal.waitForOpen
+21:55:41.147 INFO  step: fill required user fields
+21:55:41.147 DEBUG UserModal.fillUsername | {"value":"e2e_newuser_mq1cggyy"}
+21:55:41.154 DEBUG UserModal.fillPassword
+21:55:41.161 DEBUG required fields filled | {"username":"e2e_newuser_mq1cggyy"}
+21:55:41.162 INFO  step: fill email field | {"email":"this-is-not-an-email"}
+21:55:41.162 DEBUG UserModal.fillEmail | {"value":"this-is-not-an-email"}
+21:55:41.169 INFO  step: click Submit button
+21:55:41.169 INFO  UserModal.submit
+21:55:41.428 INFO  step: assert email field error Invalid email format
+21:55:41.437 INFO  step: assert user form remains open
+21:55:41.451 INFO  ■ Scenario end

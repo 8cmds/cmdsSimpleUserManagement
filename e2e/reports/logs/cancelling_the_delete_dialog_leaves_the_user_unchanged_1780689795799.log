@@ -1,0 +1,25 @@
+22:03:15.800 INFO  ▶ Scenario start: "Cancelling the delete dialog leaves the user unchanged"
+22:03:15.832 INFO  step: I am on the login page
+22:03:15.832 INFO  LoginPage.goto
+22:03:15.866 INFO  step: fill login form with admin credentials
+22:03:15.866 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:03:15.878 DEBUG LoginPage.fillPassword
+22:03:15.883 INFO  step: click Login button
+22:03:15.883 INFO  LoginPage.clickLoginButton
+22:03:15.917 INFO  step: assert dashboard visible
+22:03:15.917 DEBUG LoginPage.waitForDashboard
+22:03:15.976 DEBUG DashboardPage.waitForLoad
+22:03:16.015 INFO  step: create test user via API
+22:03:16.080 DEBUG DashboardPage.waitForLoad
+22:03:16.109 DEBUG test user created | {"id":87,"username":"e2e_testuser_mq1cq7zs"}
+22:03:16.109 INFO  step: click Delete for test user | {"username":"e2e_testuser_mq1cq7zs"}
+22:03:16.110 INFO  DashboardPage.clickDeleteFor | {"username":"e2e_testuser_mq1cq7zs"}
+22:03:16.150 INFO  step: assert confirmation dialog visible
+22:03:16.151 DEBUG ConfirmDialog.waitForOpen
+22:03:16.153 INFO  step: cancel action
+22:03:16.153 INFO  ConfirmDialog.cancel
+22:03:16.393 DEBUG ConfirmDialog.waitForClosed
+22:03:16.397 INFO  step: assert test user still present | {"username":"e2e_testuser_mq1cq7zs"}
+22:03:16.400 INFO  cleanup: deleting test users | {"ids":[87]}
+22:03:16.471 DEBUG cleanup: deleted user | {"id":87}
+22:03:16.473 INFO  ■ Scenario end

@@ -1,0 +1,32 @@
+22:03:20.750 INFO  ▶ Scenario start: "Editing a user to use an already taken username shows an error"
+22:03:20.787 INFO  step: I am on the login page
+22:03:20.787 INFO  LoginPage.goto
+22:03:20.831 INFO  step: fill login form with admin credentials
+22:03:20.831 DEBUG LoginPage.fillUsername | {"value":"admin"}
+22:03:20.843 DEBUG LoginPage.fillPassword
+22:03:20.848 INFO  step: click Login button
+22:03:20.849 INFO  LoginPage.clickLoginButton
+22:03:20.884 INFO  step: assert dashboard visible
+22:03:20.884 DEBUG LoginPage.waitForDashboard
+22:03:20.957 DEBUG DashboardPage.waitForLoad
+22:03:20.997 INFO  step: create test user via API
+22:03:21.074 DEBUG DashboardPage.waitForLoad
+22:03:21.107 DEBUG test user created | {"id":93,"username":"e2e_testuser_mq1cqbte"}
+22:03:21.108 INFO  step: create second test user via API
+22:03:21.182 DEBUG DashboardPage.waitForLoad
+22:03:21.214 DEBUG second test user created | {"id":94,"username":"e2e_testuser2_mq1cqbte"}
+22:03:21.214 INFO  step: click Edit for test user | {"username":"e2e_testuser_mq1cqbte"}
+22:03:21.214 INFO  DashboardPage.clickEditFor | {"username":"e2e_testuser_mq1cqbte"}
+22:03:21.252 INFO  step: assert Edit User form visible
+22:03:21.252 DEBUG UserModal.waitForOpen
+22:03:21.262 INFO  step: fill second test user username | {"username":"e2e_testuser2_mq1cqbte"}
+22:03:21.262 DEBUG UserModal.fillUsername | {"value":""}
+22:03:21.268 DEBUG UserModal.fillUsername | {"value":"e2e_testuser2_mq1cqbte"}
+22:03:21.273 INFO  step: click Submit button
+22:03:21.273 INFO  UserModal.submit
+22:03:21.518 INFO  step: assert form error Username is already taken
+22:03:21.542 INFO  step: assert user form remains open
+22:03:21.554 INFO  cleanup: deleting test users | {"ids":[93,94]}
+22:03:21.626 DEBUG cleanup: deleted user | {"id":93}
+22:03:21.635 DEBUG cleanup: deleted user | {"id":94}
+22:03:21.637 INFO  ■ Scenario end
